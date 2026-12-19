@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#choose-a-project">Choose a project</a> &nbsp; · &nbsp; <a href="#project-gallery">Gallery</a> &nbsp; · &nbsp; <a href="#open-source">Open source</a> &nbsp; · &nbsp; <a href="https://github.com/Kalyan-23">GitHub profile</a>
+  <a href="#choose-a-project">Choose a project</a> &nbsp; · &nbsp; <a href="#project-gallery">Gallery</a> &nbsp; · &nbsp; <a href="https://github.com/Kalyan-23">GitHub profile</a>
 </p>
 
 **Kalyan’s project index** brings together interactive demonstrations, code walkthroughs and experiments. Pick a question below or open a project card. The exercises work right in GitHub. The RoundCue practice sessions open in the live app.
@@ -32,14 +32,14 @@ Prefer reading? [Compare two interview answers](https://github.com/Kalyan-23/Rou
 <details>
 <summary><strong>How does an action on screen change the underlying data?</strong></summary>
 
-Compare three different decisions. [Reserve a seat](https://github.com/Kalyan-23/BusReservationSystem#seat-12), [toggle a bookmark](https://github.com/Kalyan-23/Social-Network#save-a-post) or [rank campus alerts](https://github.com/Kalyan-23/RA2311056010041#sort-the-inbox). Each walkthrough links to the implementation.
+Compare two decisions. [Reserve a seat](https://github.com/Kalyan-23/BusReservationSystem#seat-12) or [toggle a bookmark](https://github.com/Kalyan-23/Social-Network#save-a-post). Each walkthrough links to the implementation.
 
 </details>
 
 <details>
 <summary><strong>Can I learn from a small code example?</strong></summary>
 
-[Trace an arithmetic expression](https://github.com/Kalyan-23/IR-Generator-Compiler#trace-an-expression) through the compiler or [change a CSS rule](https://github.com/Kalyan-23/Netflix-clone-ui#inside-the-layout) and check how a desktop layout behaves on a narrow screen.
+[Trace an arithmetic expression](https://github.com/Kalyan-23/IR-Generator-Compiler#trace-an-expression) through the compiler and check which calculations it reuses.
 
 </details>
 
@@ -82,24 +82,10 @@ Compare three different decisions. [Reserve a seat](https://github.com/Kalyan-23
       Trace an expression · <a href="https://github.com/Kalyan-23/IR-Generator-Compiler">Source</a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Kalyan-23/RA2311056010041#sort-the-inbox"><img width="100%" src="https://raw.githubusercontent.com/Kalyan-23/RA2311056010041/main/.github/readme/cover.svg" alt="Campus Pulse · Sort a priority inbox"><br><strong>Campus Pulse</strong></a><br>
-      Sort a priority inbox · <a href="https://github.com/Kalyan-23/RA2311056010041">Source</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
       <a href="https://github.com/Kalyan-23/ResumeIQ#score-lab"><img width="100%" src="https://raw.githubusercontent.com/Kalyan-23/ResumeIQ/main/.github/readme/cover.svg" alt="ResumeIQ · Calculate a sample score"><br><strong>ResumeIQ</strong></a><br>
       Calculate a sample score · <a href="https://github.com/Kalyan-23/ResumeIQ">Source</a>
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Kalyan-23/Netflix-clone-ui#inside-the-layout"><img width="100%" src="https://raw.githubusercontent.com/Kalyan-23/Netflix-clone-ui/main/.github/readme/cover.svg" alt="Netflix UI Study · Try a CSS experiment"><br><strong>Netflix UI Study</strong></a><br>
-      Try a CSS experiment · <a href="https://github.com/Kalyan-23/Netflix-clone-ui">Source</a>
-    </td>
   </tr>
 </table>
-
-## Open source
-
-[Clipy · Follow a screen recording](https://github.com/Kalyan-23/clipy#choose-a-path) explores how activity on screen becomes timestamped evidence. This repository tracks the [upstream Clipy project](https://github.com/clipy-recorder/clipy).
 
 [Back to the project picker](#choose-a-project) · [Browse public repositories](https://github.com/Kalyan-23?tab=repositories)
